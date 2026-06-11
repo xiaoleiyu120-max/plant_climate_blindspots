@@ -1,0 +1,24 @@
+{
+  "project_name": "plant_climate_blindspots_natcomm",
+  "local_data_dir": "/path/to/plant_climate_blindspots_data",
+  "rounded_filter_output_dir": "/path/to/plant_climate_blindspots_data/adjusted_output",
+  "reuse_data_dir": "/path/to/reused_orchidaceae_blindspots_data",
+  "reuse_assets": {
+    "global_1deg_grid": "/path/to/global_1deg_grid_minus60_85.gpkg",
+    "wdpa_1deg_coverage": "/path/to/wdpa_1deg_protected_coverage.csv",
+    "world_land_110m": "/path/to/ne_110m_land.shp",
+    "ecoregions_2017": "/path/to/Ecoregions2017.shp",
+    "orchidaceae_qc_grid_metrics": "/path/to/orchidaceae_gbif_wdpa_1deg_blindspot_metrics_qc.csv"
+  },
+  "analysis_defaults": {
+    "grid_resolution_degrees": 1.0,
+    "latitude_min": -60,
+    "latitude_max": 85,
+    "richness_percentile_min": 0.9,
+    "sampling_percentile_max": 0.5,
+    "protected_fraction_max": 0.17,
+    "climate_exposure_percentile_min": 0.75,
+    "coordinate_uncertainty_max_m": 50000,
+    "excluded_basis_of_record": ["LIVING_SPECIMEN", "FOSSIL_SPECIMEN"]
+  }
+}
